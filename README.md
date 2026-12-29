@@ -52,8 +52,7 @@ Tạo bản thiết kế bằng Stitch hoặc Figma theo mô tả dưới đây,
 
 ### Link thiết kế (cập nhật sau khi tạo và chia sẻ)
 
-- Google Stitch: **DÁN LINK CHIA SẺ STITCH TẠI ĐÂY**
-- Figma (nếu sử dụng): **DÁN LINK CHIA SẺ FIGMA TẠI ĐÂY**
+- Google Stitch: https://stitch.google.com/projects/3848810476461664201
 
 ## 7. Deploy miễn phí bằng GitHub Pages
 
