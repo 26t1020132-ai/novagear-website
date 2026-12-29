@@ -64,7 +64,7 @@ Tạo bản thiết kế bằng Stitch hoặc Figma theo mô tả dưới đây,
 5. Chọn nhánh `main`, thư mục `/ (root)`, nhấn **Save**.
 6. Chờ GitHub tạo website. Đường dẫn thường có dạng `https://TEN-GITHUB.github.io/novagear-website/`.
 
-Sau khi deploy, dán URL website vào đây: **DÁN LINK WEBSITE ĐÃ DEPLOY TẠI ĐÂY**.
+Sau khi deploy, dán URL website vào đây: https://stitch.google.com/projects/3848810476461664201 .
 
 ---
 Bài tập thực hành giao diện — NovaGear.
