@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaGear - Phụ kiện gaming và thiết bị công nghệ dành cho góc máy của bạn.">
+  <title>NovaGear — Nâng cấp góc gaming</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { ink: '#0b1020', panel: '#121a2e', violet: '#8b5cf6', cyan: '#22d3ee' },
+        fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui'] }
+      }}
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-ink text-slate-100">
+  <div class="announcement">🚀 Miễn phí vận chuyển cho đơn hàng từ 999.000đ <span>•</span> Đổi trả trong 7 ngày</div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#" aria-label="NovaGear trang chủ">
+        <img src="assets/logo.svg" alt="NovaGear logo"><span>Nova<span class="brand-accent">Gear</span></span>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Mở menu">☰</button>
+      <nav id="mainNav" class="main-nav">
+        <a class="active" href="#home">Trang chủ</a><a href="#products">Sản phẩm</a><a href="#categories">Danh mục</a><a href="#about">Về chúng tôi</a>
+      </nav>
+      <div class="nav-actions">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm sản phẩm..."></label>
+        <button class="login-btn" id="loginBtn">Đăng nhập</button>
+        <button class="cart-btn" id="cartBtn" aria-label="Giỏ hàng">♧ <span>Giỏ hàng</span><b id="cartCount">0</b></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR SETUP. YOUR RULES.</div>
+        <h1>Nâng cấp góc máy.<br><span>Chinh phục</span> cuộc chơi.</h1>
+        <p>Khám phá phụ kiện gaming và thiết bị công nghệ được tuyển chọn để mỗi phút trải nghiệm đều khác biệt.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#products">Khám phá ngay <span>↗</span></a><a class="text-link" href="#categories">Xem danh mục <span>→</span></a></div>
+        <div class="hero-stats"><div><strong>120+</strong><small>Sản phẩm</small></div><i></i><div><strong>4.9/5</strong><small>Đánh giá</small></div><i></i><div><strong>24/7</strong><small>Hỗ trợ</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="glow"></div>
+        <div class="hero-tag tag-top">NEW ARRIVAL <b>✦</b></div>
+        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1100&q=85" alt="Góc máy tính gaming hiện đại" class="hero-image">
+        <div class="hero-tag tag-bottom"><span class="tag-dot"></span> BUILD YOUR DREAM SETUP</div>
+        <div class="floating-card"><span>✦</span><div><b>Gear up!</b><small>Ready to play</small></div></div>
+      </div>
+    </section>
+
+    <section id="categories" class="container section">
+      <div class="section-heading"><div><p class="eyebrow">BROWSE BY CATEGORY</p><h2>Chọn gear theo <span>chất riêng</span></h2></div><a class="text-link" href="#products">Tất cả sản phẩm →</a></div>
+      <div class="category-grid">
+        <a href="#products" class="category-card cat-keyboard"><span class="category-icon">⌨</span><div><h3>Bàn phím</h3><p>Gõ chất, chơi đỉnh</p></div><b>↗</b></a>
+        <a href="#products" class="category-card cat-mouse"><span class="category-icon">◉</span><div><h3>Chuột gaming</h3><p>Chuẩn từng chuyển động</p></div><b>↗</b></a>
+        <a href="#products" class="category-card cat-headset"><span class="category-icon">♫</span><div><h3>Tai nghe</h3><p>Đắm chìm âm thanh</p></div><b>↗</b></a>
+        <a href="#products" class="category-card cat-accessory"><span class="category-icon">▦</span><div><h3>Phụ kiện</h3><p>Hoàn thiện setup</p></div><b>↗</b></a>
+      </div>
+    </section>
+
+    <section id="products" class="container section products-section">
+      <div class="section-heading"><div><p class="eyebrow">THE COMMUNITY PICKS</p><h2>Sản phẩm <span>nổi bật</span></h2><p class="section-subtitle">Những món gear được yêu thích trong cộng đồng NovaGear.</p></div><div class="product-filters"><button class="filter active" data-filter="all">Tất cả</button><button class="filter" data-filter="keyboard">Bàn phím</button><button class="filter" data-filter="mouse">Chuột</button><button class="filter" data-filter="headset">Tai nghe</button></div></div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="keyboard" data-name="Bàn phím cơ Nova K87"><div class="product-image"><span class="product-label">BÁN CHẠY</span><img src="https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=700&q=80" alt="Bàn phím cơ gaming"></div><div class="product-info"><p class="product-type">KEYBOARD</p><h3>Bàn phím cơ Nova K87</h3><div class="rating">★★★★★ <span>(128)</span></div><div class="product-bottom"><strong>1.290.000đ</strong><button class="add-btn" aria-label="Thêm bàn phím vào giỏ">+</button></div></div></article>
+        <article class="product-card" data-category="mouse" data-name="Chuột gaming Pulse X"><div class="product-image"><span class="product-label new">MỚI</span><img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=700&q=80" alt="Chuột máy tính gaming"></div><div class="product-info"><p class="product-type">MOUSE</p><h3>Chuột gaming Pulse X</h3><div class="rating">★★★★★ <span>(96)</span></div><div class="product-bottom"><strong>790.000đ</strong><button class="add-btn" aria-label="Thêm chuột vào giỏ">+</button></div></div></article>
+        <article class="product-card" data-category="headset" data-name="Tai nghe Sonic Pro"><div class="product-image"><img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=700&q=80" alt="Tai nghe chụp tai"></div><div class="product-info"><p class="product-type">HEADSET</p><h3>Tai nghe Sonic Pro</h3><div class="rating">★★★★★ <span>(84)</span></div><div class="product-bottom"><strong>1.050.000đ</strong><button class="add-btn" aria-label="Thêm tai nghe vào giỏ">+</button></div></div></article>
+        <article class="product-card" data-category="accessory" data-name="Lót chuột RGB Zone"><div class="product-image"><img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=700&q=80" alt="Phụ kiện máy tính trên bàn"></div><div class="product-info"><p class="product-type">ACCESSORY</p><h3>Lót chuột RGB Zone</h3><div class="rating">★★★★☆ <span>(52)</span></div><div class="product-bottom"><strong>390.000đ</strong><button class="add-btn" aria-label="Thêm lót chuột vào giỏ">+</button></div></div></article>
+      </div>
+      <p id="emptyState" class="empty-state" hidden>Không tìm thấy sản phẩm phù hợp. Hãy thử từ khóa khác nhé!</p>
+    </section>
+
+    <section class="container best-seller">
+      <div class="best-copy"><p class="eyebrow">PLAYER FAVORITE</p><h2>Gear tốt.<br><span>Trận đấu chất.</span></h2><p>Đừng để thiết bị giới hạn kỹ năng của bạn. Chọn phụ kiện phù hợp và tạo nên góc chơi mang dấu ấn riêng.</p><a class="primary-btn" href="#products">Chọn sản phẩm <span>↗</span></a></div>
+      <div class="best-visual"><img src="https://images.unsplash.com/photo-1592840496694-26d035b52b48?auto=format&fit=crop&w=1000&q=85" alt="Bộ máy tính và phụ kiện gaming"></div>
+    </section>
+
+    <section id="about" class="container benefits">
+      <div><span>✦</span><h3>Sản phẩm chọn lọc</h3><p>Thông tin rõ ràng, ưu tiên trải nghiệm thực tế.</p></div>
+      <div><span>↗</span><h3>Giao hàng toàn quốc</h3><p>Đóng gói cẩn thận, cập nhật đơn hàng.</p></div>
+      <div><span>♡</span><h3>Hỗ trợ tận tâm</h3><p>Luôn sẵn sàng giải đáp thắc mắc của bạn.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-main"><div><a class="brand" href="#"><img src="assets/logo.svg" alt=""><span>Nova<span class="brand-accent">Gear</span></span></a><p>Build your dream setup.<br>Thiết bị tốt hơn, trải nghiệm khác biệt hơn.</p></div><div><h4>Khám phá</h4><a href="#products">Sản phẩm</a><a href="#categories">Danh mục</a><a href="#about">Về NovaGear</a></div><div><h4>Hỗ trợ</h4><a href="#">Chính sách đổi trả</a><a href="#">Vận chuyển</a><a href="#">Câu hỏi thường gặp</a></div><div><h4>Kết nối</h4><p>Hotline: 1900 1234</p><p>Email: hello@novagear.vn</p><div class="socials"><a href="#">f</a><a href="#">◎</a><a href="#">♪</a></div></div></div><div class="container footer-bottom"><span>© 2026 NovaGear. Website học tập.</span><span>Designed with ✦ for gamers</span></div></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
